@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_videogamesales_reg",
+  "source_file": "assignment 3/Q1.txt",
+  "source_blob_sha": "b274f1659acb7d5358c85506fcef47f8935f2342",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "Video-game-sales regression exercise (SAS source shipped with a .txt extension in the repo): PROC FREQ crosstab of Platform*Genre*Rating, PROC CONTENTS, a DATA step recoding Platform/Genre/Rating into ~24 dummy indicator variables plus an 'age' feature, then PROC REG modeling Global_Sales on the dummies and critic/user score fields. Substitutions: (1) 'LIBNAME REG; set reg.videogamesales_main;' replaced with a CSV read (input/videogamesales_main.csv, 20 rows) built with the exact column names/types and the same Platform/Genre/Rating category values the script's IF/THEN recoding branches on, so every dummy variable actually gets exercised; (2) dropped the duplicate log-transformed PROC REG blocks (same technique repeated with log() inputs) to keep the bundle to one representative regression -- the FREQ/CONTENTS/DATA-step recoding/REG logic is otherwise unchanged from the original."
+}

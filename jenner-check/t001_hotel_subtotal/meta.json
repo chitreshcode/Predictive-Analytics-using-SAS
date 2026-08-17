@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hotel_subtotal",
+  "source_file": "Assignment 1/Hotel.sas",
+  "source_blob_sha": "6a1b26c2595b058744b91f73949c0e24dbeea124",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "Hotel booking bill-calculation exercise: fixed-width input of hotel stay records, date reconstruction with catx/input/anydtdte32., conditional subtotal + tax logic across 5 chained DATA steps. Edits: infile 'E:\\Users\\cxk190003\\Downloads\\Hotel.dat' replaced with an inline datalines block containing the first 15 rows verbatim (byte-for-byte, same column positions) from the repo's own Assignment 1/Hotel.dat, since the shipped runner uploads only script text and no data files. All PROC/DATA logic unchanged."
+}

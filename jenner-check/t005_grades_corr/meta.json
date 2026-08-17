@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_grades_corr",
+  "source_file": "Assignment2/code/grades.sas",
+  "source_blob_sha": "3ea61d26334780d34320715048ed248eddc0b9ac",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "Study-time/GPA correlation exercise: PROC CONTENTS, PROC SORT by Section, PROC CORR (AveTime, GPA, Units) by Section. Substitutions: (1) 'LIBNAME ClasData; set ClasData.study_gpa;' replaced with an inline datalines block containing the first 20 real rows extracted directly from the repo's own Assignment2/code/study_gpa.sas7bdat -- same columns, same values, both Section groups represented; (2) the PROC SGPLOT histogram/density step was dropped (graphics-only, no listing output to snapshot) -- PROC CONTENTS/SORT/CORR logic is unchanged from the original."
+}

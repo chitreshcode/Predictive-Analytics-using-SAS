@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_pizza_survey",
+  "source_file": "Assignment 1/Pizza.sas",
+  "source_blob_sha": "60b70a70c82aac48549ebd46bd5d5df0e25435e2",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "SAS-Studio-generated import of a pizza-topping preference survey: informat/format-driven read of the survey columns, PROC PRINT, PROC MEANS, PROC CONTENTS. Edits: infile 'Pizza.csv' replaced with 'infile datalines dsd missover;' feeding an inline datalines block containing the first 15 rows verbatim from the repo's own Assignment 1/Pizza.csv; the PROC IMPORT step (which requires a file on disk) was dropped since it re-read the identical CSV under DBMS=CSV -- the informat-driven read, PROC PRINT/MEANS/CONTENTS logic is unchanged from the original."
+}

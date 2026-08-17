@@ -1,0 +1,57 @@
+
+  Obs  roomno  guest  checkin_month  checkin_day  checkin_year  checkout_month  checkout_day  checkout_year  internet_use  days_use       roomtype  rate
+-----  ------  -----  -------------  -----------  ------------  --------------  ------------  -------------  ------------  --------  -------------  ----
+    1     211      3              2            7          2014               2            11           2014  NO                   .  Deluxe Suite    295
+    2     214      2              2            2          2014               2            12           2014  NO                   .  Basic no view    75
+    3     216      4              2            2          2014               2            13           2014  NO                   .  Suite           255
+    4     220      5              2            3          2014               2            12           2014  YES                  2  Basic w/view    155
+    5     221      3              2            3          2014               2            12           2014  NO                   .  Luxury          195
+    6     223      5              2            7          2014               2            13           2014  NO                   .  Suite           255
+    7     238      4              1           31          2014               2            13           2014  YES                 10  Basic w/view    155
+    8     241      1              2            1          2014               2            13           2014  YES                  3  Luxury          195
+    9     244      5              2            3          2014               2            12           2014  YES                  9  Deluxe Suite    295
+   10     247      4              2            7          2014               2            11           2014  YES                  4  Basic no view    75
+   11     248      4              2            8          2014               2            13           2014  YES                  5  Basic no view    75
+   12     253      3              2            2          2014               2            12           2014  YES                  7  Suite           255
+   13     255      5              2            8          2014               2            13           2014  NO                   .  Basic w/view    155
+   14     270      1              2            4          2014               2            12           2014  NO                   .  Deluxe Suite    295
+   15     272      2              2            2          2014               2            11           2014  YES                  7  Suite           255
+
+                                              HOTEL  Dataset with subtotal
+
+  Obs  roomno  guest  internet_use  days_use       roomtype  rate  checkin_date  checkout_date  subtotal
+    1     211      3  NO                   .  Deluxe Suite    295      02/07/14       02/11/14      1200
+    2     214      2  NO                   .  Basic no view    75      02/02/14       02/12/14       760
+    3     216      4  NO                   .  Suite           255      02/02/14       02/13/14      2835
+    4     220      5  YES                  2  Basic w/view    155      02/03/14       02/12/14    1449.9
+    5     221      3  NO                   .  Luxury          195      02/03/14       02/12/14      1775
+    6     223      5  NO                   .  Suite           255      02/07/14       02/13/14      1570
+    7     238      4  YES                 10  Basic w/view    155      01/31/14       02/13/14    2099.5
+    8     241      1  YES                  3  Luxury          195      02/01/14       02/13/14   2359.85
+    9     244      5  YES                  9  Deluxe Suite    295      02/03/14       02/12/14   2744.55
+   10     247      4  YES                  4  Basic no view    75      02/07/14       02/11/14     354.8
+   11     248      4  YES                  5  Basic no view    75      02/08/14       02/13/14    434.75
+   12     253      3  YES                  7  Suite           255      02/02/14       02/12/14   2609.65
+   13     255      5  NO                   .  Basic w/view    155      02/08/14       02/13/14       815
+   14     270      1  NO                   .  Deluxe Suite    295      02/04/14       02/12/14      2360
+   15     272      2  YES                  7  Suite           255      02/02/14       02/11/14   2344.65
+
+                                                HOTEL Dataset with total
+
+  Obs  total_value  roomno  guest  internet_use  days_use       roomtype  rate  checkin_date  checkout_date  subtotal
+    1         1293     211      3  NO                   .  Deluxe Suite    295      02/07/14       02/11/14      1200
+    2        818.9     214      2  NO                   .  Basic no view    75      02/02/14       02/12/14       760
+    3      3054.71     216      4  NO                   .  Suite           255      02/02/14       02/13/14      2835
+    4      1562.27     220      5  YES                  2  Basic w/view    155      02/03/14       02/12/14    1449.9
+    5      1912.56     221      3  NO                   .  Luxury          195      02/03/14       02/12/14      1775
+    6      1691.68     223      5  NO                   .  Suite           255      02/07/14       02/13/14      1570
+    7      2262.21     238      4  YES                 10  Basic w/view    155      01/31/14       02/13/14    2099.5
+    8      2542.74     241      1  YES                  3  Luxury          195      02/01/14       02/13/14   2359.85
+    9      2957.25     244      5  YES                  9  Deluxe Suite    295      02/03/14       02/12/14   2744.55
+   10        382.3     247      4  YES                  4  Basic no view    75      02/07/14       02/11/14     354.8
+   11       468.44     248      4  YES                  5  Basic no view    75      02/08/14       02/13/14    434.75
+   12       2811.9     253      3  YES                  7  Suite           255      02/02/14       02/12/14   2609.65
+   13       878.16     255      5  NO                   .  Basic w/view    155      02/08/14       02/13/14       815
+   14       2542.9     270      1  NO                   .  Deluxe Suite    295      02/04/14       02/12/14      2360
+   15      2526.36     272      2  YES                  7  Suite           255      02/02/14       02/11/14   2344.65
+

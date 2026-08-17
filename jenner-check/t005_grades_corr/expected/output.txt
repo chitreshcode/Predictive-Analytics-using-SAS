@@ -1,0 +1,62 @@
+                                           The Contents of the grade Data Set
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: grade
+Observations:  20
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  AveTime    Num      8          
+  2  FInitial  Char      1          
+  3  GPA        Num      8          
+  4  ID         Num      8          
+  5  LastName  Char     20          
+  6  Section   Char      2          
+  7  Units      Num      8          
+
+-------------------------------------------------------------------------------
+
+                                           The Contents of the grade Data Set
+
+                    The CORR Procedure
+                    3 Variables:    AveTime   GPA   Units
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+AveTime          7  27.63819  11.85101  193.46730  12.37029  49.72176
+GPA              7   2.68286   0.29073   18.78000   2.42000   3.30000
+Units            7  11.71429   2.36039   82.00000   9.00000  14.00000
+   Pearson Correlation Coefficients, N = 7
+          Prob > |r| under H0: Rho=0
+             AveTime       GPA     Units
+--------  --------  --------  --------
+AveTime    1.00000  -0.56416   0.69540
+              .       0.1871    0.0828
+GPA       -0.56416   1.00000  -0.55964
+            0.1871      .       0.1914
+Units      0.69540  -0.55964   1.00000
+            0.0828    0.1914      .
+                    The CORR Procedure
+                    3 Variables:    AveTime   GPA   Units
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+AveTime         13  24.07449  14.56672  312.96841   4.79061  49.99040
+GPA             13   2.46923   0.23379   32.10000   1.93000   2.71000
+Units           13  14.76923   3.46780  192.00000  10.00000  19.00000
+   Pearson Correlation Coefficients, N = 13
+          Prob > |r| under H0: Rho=0
+             AveTime       GPA     Units
+--------  --------  --------  --------
+AveTime    1.00000  -0.21010   0.31901
+              .       0.4909    0.2881
+GPA       -0.21010   1.00000   0.10461
+            0.4909      .       0.7338
+Units      0.31901   0.10461   1.00000
+            0.2881    0.7338      .
