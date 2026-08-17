@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T15:37:12Z",
+  "_captured_run_id": "r_7484746ae25b442dac3e9abeec503dbc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 18 rows from DATALINES.",
+    "NOTE: Wrote Earthquake (18 rows, 5 columns).",
+    "NOTE: Read 18 rows from Earthquake.",
+    "NOTE: Wrote top2state (18 rows, 5 columns).",
+    "NOTE: PROC PRINT data=top2state"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

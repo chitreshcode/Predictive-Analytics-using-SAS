@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA reg_videogamesales_main
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote reg_videogamesales_main (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=reg_videogamesales_main
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables
+NOTE: PROC CONTENTS data=reg_videogamesales_main
+
+NOTE: PROC CONTENTS completed: 20 observations, 9 variables
+NOTE: DATA sales
+
+
+NOTE: Read 20 rows from reg_videogamesales_main.
+NOTE: Wrote sales (20 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=Sales
+
+NOTE: <jenner-runtime>: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: <jenner-runtime>: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: <jenner-runtime>: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   wii = Intercept - 1 * x360 - 1 * ps2 - 1 * psp - 1 * ps3 - 1 * ds - 1 * gba - 1 * gc - 1 * pc
+NOTE:   shooter = -1.120500256 * Intercept - 0.02740867021 * critic_score - 0.01241879325 * critic_count + 0.4317307051 * user_score + 0.001822980399 * user_count + 0.1667839344 * x360 + 0.2109567936 * ps2 + 0.1768513471 * psp + 0.01668353839 * ps3 + 0.2413189423 * ds + 0.1835425612 * gba + 0.2299972746 * gc + 0.495170701 * pc - 0.1716118428 * action - 0.1079910784 * adventure - 0.02832780831 * fighting + 0.1504786193 * misc - 0.1158948317 * puzzle + 0.004142378802 * racing - 0.3334315972 * strategy
+NOTE:   simulation = 7.919341113 * Intercept + 0.1042157986 * critic_score - 0.08707060538 * critic_count - 1.895232162 * user_score + 0.007070827864 * user_count - 0.5521767304 * x360 - 1.245831201 * ps2 - 1.300313425 * psp - 0.88952266 * ps3 - 1.015936826 * ds - 1.645069471 * gba - 1.796692493 * gc - 0.6239946493 * pc + 0.5540455981 * action + 1.187540325 * adventure + 0.908431041 * fighting - 2.427777438 * misc - 0.2206904799 * puzzle - 0.05258276414 * racing + 0.4389781298 * strategy
+NOTE:   sports = -5.798840857 * Intercept - 0.0768071284 * critic_score + 0.09948939863 * critic_count + 1.463501457 * user_score - 0.008893808263 * user_count + 0.385392796 * x360 + 1.034874408 * ps2 + 1.123462078 * psp + 0.8728391216 * ps3 + 0.7746178833 * ds + 0.4615269095 * gba + 1.566695219 * gc + 0.1288239482 * pc - 1.382433755 * action - 2.079549247 * adventure - 1.880103233 * fighting + 1.277298819 * misc - 0.6634146884 * puzzle - 0.9515596147 * racing - 1.105546533 * strategy
+NOTE:   e10 = -6.616542817 * Intercept - 0.2742813758 * critic_score + 0.1146767304 * critic_count + 3.336151467 * user_score - 0.007428193205 * user_count + 0.7071245022 * x360 + 2.069465148 * ps2 + 0.4136232674 * psp + 0.6017364896 * ps3 + 1.153222128 * ds + 1.76164427 * gba + 0.883565644 * gc + 0.8793273188 * pc + 0.1805876922 * action - 1.186202639 * adventure + 1.183315905 * fighting + 2.386074154 * misc + 0.1541649053 * puzzle + 0.9785441742 * racing + 0.4074687966 * strategy
+NOTE:   e = 5.428771664 * Intercept + 0.1645493581 * critic_score - 0.04491957194 * critic_count - 2.099806439 * user_score + 0.001891116204 * user_count - 0.5203461855 * x360 - 1.245689367 * ps2 + 0.1163370192 * psp - 0.3175517832 * ps3 - 0.3179300065 * ds - 1.064364696 * gba - 0.1717800966 * gc - 0.9348343605 * pc - 0.9186820032 * action - 0.2989076023 * adventure - 1.563330144 * fighting - 1.343515696 * misc - 0.461187621 * puzzle - 0.9934144659 * racing - 0.3703028011 * strategy
+NOTE:   m = 2.187771153 * Intercept + 0.1097320177 * critic_score - 0.06975715843 * critic_count - 1.236345029 * user_score + 0.005537077002 * user_count - 0.1867783167 * x360 - 0.8237757804 * ps2 - 0.5299602866 * psp - 0.2841847064 * ps3 - 0.8352921218 * ds - 0.6972795737 * gba - 0.7117855474 * gc + 0.05550704163 * pc + 0.7380943111 * action + 1.485110241 * adventure + 0.380014239 * fighting - 1.042558458 * misc + 0.3070227156 * puzzle + 0.01487029168 * racing - 0.03716599551 * strategy
+NOTE:   age = 33.96162703 * Intercept + 0.6703089194 * critic_score - 0.3261869535 * critic_count - 10.21447483 * user_score + 0.03242986184 * user_count - 2.454054219 * x360 - 1.773505462 * ps2 - 3.169697088 * psp - 6.755840212 * ps3 - 1.812326184 * ds + 1.475651879 * gba - 2.066364273 * gc - 6.664858055 * pc + 1.894484059 * action + 3.131527132 * adventure + 7.075010568 * fighting - 7.059906668 * misc + 2.675134047 * puzzle + 2.652638107 * racing + 12.22632211 * strategy
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.

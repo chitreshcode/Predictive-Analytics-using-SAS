@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_earthquake_stats",
+  "source_file": "Assignment2/code/earthquake.sas",
+  "source_blob_sha": "d7997297ba8d3badc866328e619ae89f9500daa8",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "Historical-earthquake summary-stats exercise: filter to top-2 states, PROC MEANS by state/year, PROC TABULATE, grouped-mean output dataset, PROC TTEST comparing California vs Alaska magnitudes. Substitutions: (1) 'LIBNAME ClasData; set ClasData.earthquakes;' replaced with an inline datalines block (18 rows) built from the real column shape/values (Year/Month/Day/State/Magnitude) found in the repo's own Assignment2/code/earthquakes.sas7bdat, including rows in the 2002-2011 window the script's WHERE/class filters need; (2) the two ODS RTF file exports and the PROC SGPANEL plot were swapped for a PROC PRINT of the same grouped-mean output dataset, since RTF/graphics aren't useful listing snapshots -- all PROC MEANS/TABULATE/TTEST statistical logic is unchanged from the original."
+}

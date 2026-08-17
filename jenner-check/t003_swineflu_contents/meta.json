@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_swineflu_contents",
+  "source_file": "Assignment 1/SwineFlu.sas",
+  "source_blob_sha": "10279dd9be37ab1a7a1f7c41ea599af794b8d0da",
+  "source_commit": "7806219180c75770d7ebe0b8d5266b5ba3c6b9dd",
+  "notes": "2009 swine-flu case/death tracking exercise: three fixed-width reads with column-pointer input, yymmdd10. date informats, labels, PROC PRINT and PROC CONTENTS. Edits: each infile 'E:\\Users\\cxk190003\\Downloads\\SwineFlu2009.dat' replaced with an inline datalines block containing the first 15 rows verbatim (byte-for-byte, same column positions, trailing spaces preserved) from the repo's own Assignment 1/SwineFlu2009.dat. All PROC/DATA logic unchanged."
+}
